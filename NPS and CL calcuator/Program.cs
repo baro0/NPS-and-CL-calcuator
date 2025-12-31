@@ -77,7 +77,6 @@ class Program
 
         Console.WriteLine("=== NPS & SL калкулатор от Excel ===\n");
 
-        //Console.Write("Въведи път до Excel файла (.xlsx): ");
         string path = "C:\\Users\\Windows 10\\Desktop\\Данни - Анонимизирани оценки\\Данни - оценки на агенти\\NPS results 5.xlsx";
 
         if (!File.Exists(path))
